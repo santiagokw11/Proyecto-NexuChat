@@ -23,7 +23,7 @@ android {
 
 dependencies {
     // Room Database
-    val room_version = "2.6.1"
+    val room_version = "2.8.5"
     implementation("androidx.room:room-runtime:$room_version")
     implementation("androidx.room:room-ktx:$room_version")
     ksp("androidx.room:room-compiler:$room_version")
@@ -47,5 +47,5 @@ dependencies {
     implementation("androidx.media3:media3-ui:1.3.0")
 
     // Login biométrico (SettingsPrivacyActivity / LoginActivity)
-    implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.biometric:biometric:1.4.0")
 }
